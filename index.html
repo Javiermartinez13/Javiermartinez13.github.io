@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO básico ===== -->
+  <title>Francisco Javier Martínez Fernández · Ingeniería de Sistemas de Información</title>
+  <meta name="description" content="Portfolio de Francisco Javier Martínez Fernández, estudiante de 4.º de Ingeniería de Sistemas de Información en la Universidad CEU San Pablo (Madrid). Python, Java, C, SQL, Linux, redes y AWS.">
+  <meta name="author" content="Francisco Javier Martínez Fernández">
+  <link rel="canonical" href="https://javiermartinez13.github.io/">
+  <meta name="theme-color" content="#0B0D10">
+
+  <!-- ===== Open Graph (vista previa al compartir en LinkedIn, WhatsApp...) ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://javiermartinez13.github.io/">
+  <meta property="og:title" content="Francisco Javier Martínez Fernández · Ingeniería de Sistemas de Información">
+  <meta property="og:description" content="Portfolio de Francisco Javier Martínez Fernández, estudiante de 4.º de Ingeniería de Sistemas de Información en la Universidad CEU San Pablo (Madrid). Python, Java, C, SQL, Linux, redes y AWS.">
+  <meta property="og:image" content="https://javiermartinez13.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- ===== Tipografías ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Se ejecuta antes de pintar la página: aplica el tema guardado (evita el
+       "parpadeo" de color) y marca que hay JavaScript para activar animaciones. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (e) { /* localStorage puede estar bloqueado: se queda el tema oscuro */ }
+    })();
+  </script>
+  <!-- Datos estructurados: ayudan a Google a entender de quién es la web -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Francisco Javier Martínez Fernández",
+    "url": "https://javiermartinez13.github.io/",
+    "jobTitle": "Estudiante de Ingeniería de Sistemas de Información",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidad CEU San Pablo" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+    "sameAs": [
+      "https://github.com/Javiermartinez13",
+      "https://www.linkedin.com/in/francisco-javier-mart%C3%ADnez-fern%C3%A1ndez-b7a306391/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <!-- ================= CABECERA (igual en todas las páginas) ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Inicio">
+        <span class="logo__mark">FJ</span><span class="logo__num">13</span>
+      </a>
+
+      <button class="icon-btn nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a>
+        <a href="formacion.html" data-i18n="nav.education">Formación</a>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="contacto.html" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="icon-btn icon-btn--text" id="langToggle" type="button"
+                aria-label="Switch to English">EN</button>
+        <button class="icon-btn" id="themeToggle" type="button"
+                aria-label="Cambiar entre modo claro y oscuro" data-i18n-aria="theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="inicio">
+      <canvas class="hero__canvas" id="telemetry" aria-hidden="true"></canvas>
+
+      <div class="hero__content container">
+        <p class="hero__typed" aria-hidden="true"><span class="hero__prompt">&gt;</span> <span id="typed"></span><span class="hero__caret"></span></p>
+
+        <h1 class="hero__title">
+          Francisco Javier<br>
+          <span class="hero__title-accent">Martínez Fernández</span>
+        </h1>
+
+        <p class="hero__lead" data-i18n="hero.lead">
+          Estudiante de 4.º de Ingeniería de Sistemas de Información. Me interesa entender cómo funciona un sistema de principio a fin —del código a la red— y construir soluciones fiables y bien documentadas.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="proyectos.html">
+            <span data-i18n="hero.cta.projects">Ver proyectos</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" id="cvButton" href="assets/cv.pdf" download="CV - Francisco Javier Martínez Fernández.pdf">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span data-i18n="hero.cta.cv">Descargar CV</span>
+          </a>
+          <a class="btn btn--ghost" href="https://github.com/Javiermartinez13" target="_blank" rel="noopener">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 .2a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.19c0 .21.15.46.55.38A8 8 0 0 0 8 .2Z"/></svg>
+            GitHub
+          </a>
+        </div>
+
+        <dl class="hero__stats">
+          <div><dt data-i18n="hero.stat.year.k">Curso</dt><dd data-i18n="hero.stat.year.v">4.º · Grado</dd></div>
+          <div><dt data-i18n="hero.stat.base.k">Base</dt><dd>Madrid</dd></div>
+          <div><dt data-i18n="hero.stat.status.k">Estado</dt><dd><span class="dot" aria-hidden="true"></span><span data-i18n="hero.stat.status.v">Disponible para prácticas</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= SOBRE MÍ ================= -->
+    <section class="section container" id="sobre-mi">
+      <header class="section__head reveal">
+        <p class="section__tag">01</p>
+        <h2 data-i18n="about.title">Sobre mí</h2>
+      </header>
+
+      <div class="about">
+        <div class="about__text reveal">
+          <p data-i18n="about.p1">
+            Soy Javier, estudiante de 4.º de Ingeniería de Sistemas de Información en la Universidad CEU San Pablo (Madrid). El grado me ha dado una visión completa de cómo se construye y se mantiene un sistema: programación, bases de datos, redes, sistemas operativos e infraestructura, junto con la gestión de proyectos TIC.
+          </p>
+          <p data-i18n="about.p2">
+            He desarrollado aplicaciones en Python, Java, C y JavaScript, he diseñado y consultado bases de datos relacionales y he administrado servidores Linux: servicios como DNS, Apache y SSH, recursos en AWS y automatización con Ansible. Además, he completado mi formación con cursos de ingeniería de datos, asistentes basados en IA y ciberseguridad.
+          </p>
+          <p data-i18n="about.p3">
+            Gran parte de mi trabajo ha sido en equipo, en proyectos organizados con requisitos, planificación y pruebas, como en un entorno profesional. Me considero una persona comprometida, responsable y con facilidad para adaptarme, y cuido que lo que entrego esté bien hecho y bien documentado.
+          </p>
+        </div>
+
+        <aside class="card datasheet reveal" aria-label="Ficha rápida" data-i18n-aria="about.sheet">
+          <p class="card__label" data-i18n="about.sheet">Ficha rápida</p>
+          <dl>
+            <div><dt data-i18n="about.k.degree">Grado</dt><dd data-i18n="about.v.degree">Ing. de Sistemas de Información</dd></div>
+            <div><dt data-i18n="about.k.uni">Universidad</dt><dd>CEU San Pablo</dd></div>
+            <div><dt data-i18n="about.k.grad">Promoción</dt><dd>2023 — 2027</dd></div>
+            <div><dt data-i18n="about.k.where">Ubicación</dt><dd data-i18n="about.v.where">Madrid, España</dd></div>
+            <div><dt data-i18n="about.k.langs">Idiomas</dt><dd data-i18n="about.v.langs">Español (nativo) · Inglés (intermedio)</dd></div>
+            <div><dt data-i18n="about.k.focus">Intereses</dt><dd data-i18n="about.v.focus">Desarrollo · IA · Sistemas</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= HABILIDADES ================= -->
+    <section class="section container" id="habilidades">
+      <header class="section__head reveal">
+        <p class="section__tag">02</p>
+        <h2 data-i18n="skills.title">Habilidades técnicas</h2>
+        <p class="section__sub" data-i18n="skills.sub">Elige una tecnología para ver para qué la uso.</p>
+      </header>
+
+      <div class="skills reveal">
+        <!-- Los grupos y chips los genera js/main.js a partir de SKILLS (js/data.js) -->
+        <div class="skills__groups" id="skillGroups"></div>
+
+        <div class="card skills__readout" id="skillReadout" aria-live="polite">
+          <p class="card__label" id="skillGroupLabel"></p>
+          <h3 id="skillName"></h3>
+          <p id="skillDesc"></p>
+        </div>
+      </div>
+
+      <noscript>
+        <p>Python · Java · C · JavaScript · HTML · CSS · R · Prolog · Node.js · Express.js · FastAPI · Bootstrap · jQuery · SQL · MySQL · SQLite · MongoDB · JSON · XML · scikit-learn · Power BI · Linux · Servicios de red · AWS · Ansible · Redes · Cisco Packet Tracer · Máquinas virtuales · Git · GitHub · Pytest · n8n · Conda · PyCharm · Microsoft Office</p>
+      </noscript>
+    </section>
+
+    <!-- ================= SIGUE EXPLORANDO ================= -->
+    <section class="section container" id="explora">
+      <header class="section__head reveal">
+        <p class="section__tag">03</p>
+        <h2 data-i18n="explore.title">Sigue explorando</h2>
+      </header>
+
+      <ul class="tiles">
+        <li class="reveal"><a class="tile" href="formacion.html">
+          <span class="tile__num">02</span>
+          <span class="tile__title" data-i18n="nav.education">Formación</span>
+          <span class="tile__text" data-i18n="explore.edu">Grado, cursos, certificaciones y actividades.</span>
+          <span class="tile__arrow" aria-hidden="true">→</span>
+        </a></li>
+        <li class="reveal"><a class="tile" href="proyectos.html">
+          <span class="tile__num">03</span>
+          <span class="tile__title" data-i18n="nav.projects">Proyectos</span>
+          <span class="tile__text" data-i18n="explore.projects">Trabajos académicos y personales, con sus tecnologías.</span>
+          <span class="tile__arrow" aria-hidden="true">→</span>
+        </a></li>
+        <li class="reveal"><a class="tile" href="contacto.html">
+          <span class="tile__num">04</span>
+          <span class="tile__title" data-i18n="nav.contact">Contacto</span>
+          <span class="tile__text" data-i18n="explore.contact">Prácticas, proyectos o cualquier consulta.</span>
+          <span class="tile__arrow" aria-hidden="true">→</span>
+        </a></li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ================= PIE ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Francisco Javier Martínez Fernández</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/Javiermartinez13" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/francisco-javier-mart%C3%ADnez-fern%C3%A1ndez-b7a306391/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:fran.m.f2005@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- data.js = contenido · main.js = lógica -->
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

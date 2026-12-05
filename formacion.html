@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===== SEO básico ===== -->
+  <title>Formación · Francisco Javier Martínez Fernández</title>
+  <meta name="description" content="Formación académica de Francisco Javier Martínez Fernández: grado en Ingeniería de Sistemas de Información en la Universidad CEU San Pablo.">
+  <meta name="author" content="Francisco Javier Martínez Fernández">
+  <link rel="canonical" href="https://javiermartinez13.github.io/formacion.html">
+  <meta name="theme-color" content="#0B0D10">
+
+  <!-- ===== Open Graph (vista previa al compartir en LinkedIn, WhatsApp...) ===== -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://javiermartinez13.github.io/formacion.html">
+  <meta property="og:title" content="Formación · Francisco Javier Martínez Fernández">
+  <meta property="og:description" content="Formación académica de Francisco Javier Martínez Fernández: grado en Ingeniería de Sistemas de Información en la Universidad CEU San Pablo.">
+  <meta property="og:image" content="https://javiermartinez13.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- ===== Tipografías ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Se ejecuta antes de pintar la página: aplica el tema guardado (evita el
+       "parpadeo" de color) y marca que hay JavaScript para activar animaciones. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+      } catch (e) { /* localStorage puede estar bloqueado: se queda el tema oscuro */ }
+    })();
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido" data-i18n="skip">Saltar al contenido</a>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progress" aria-hidden="true"><div class="progress__bar" id="progressBar"></div></div>
+
+  <!-- ================= CABECERA (igual en todas las páginas) ================= -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="Inicio">
+        <span class="logo__mark">FJ</span><span class="logo__num">13</span>
+      </a>
+
+      <button class="icon-btn nav-toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html" data-i18n="nav.home">Inicio</a>
+        <a href="formacion.html" aria-current="page" data-i18n="nav.education">Formación</a>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="contacto.html" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="icon-btn icon-btn--text" id="langToggle" type="button"
+                aria-label="Switch to English">EN</button>
+        <button class="icon-btn" id="themeToggle" type="button"
+                aria-label="Cambiar entre modo claro y oscuro" data-i18n-aria="theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido" class="page">
+    <header class="page-head container">
+      <p class="section__tag">02</p>
+      <h1 data-i18n="edu.title">Formación</h1>
+      <p class="page-head__sub" data-i18n="edu.sub">Formación académica, cursos, certificaciones y actividades, de lo más reciente a lo más antiguo.</p>
+    </header>
+
+    <section class="container page-body">
+      <!-- Las entradas se pintan desde EDUCATION (js/data.js) -->
+      <ol class="entries" id="educationList"></ol>
+      <noscript><p>Esta página necesita JavaScript para mostrar su contenido.</p></noscript>
+    </section>
+  </main>
+
+  <!-- ================= PIE ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Francisco Javier Martínez Fernández</p>
+      <ul class="footer__links">
+        <li><a href="https://github.com/Javiermartinez13" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/francisco-javier-mart%C3%ADnez-fern%C3%A1ndez-b7a306391/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:fran.m.f2005@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- data.js = contenido · main.js = lógica -->
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
