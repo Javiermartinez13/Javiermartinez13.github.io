@@ -45,8 +45,6 @@
     'hero.stat.year.k': 'Year',
     'hero.stat.year.v': '4th · BSc',
     'hero.stat.base.k': 'Base',
-    'hero.stat.status.k': 'Status',
-    'hero.stat.status.v': 'Open to internships',
     'about.title': 'About me',
     'about.p1': 'I\'m Javier, a fourth-year Information Systems Engineering student at CEU San Pablo University (Madrid). My degree has given me a complete view of how a system is built and maintained: programming, databases, networks, operating systems and infrastructure, together with IT project management.',
     'about.p2': 'I have built applications in Python, Java, C and JavaScript, designed and queried relational databases and administered Linux servers: services such as DNS, Apache and SSH, resources on AWS and automation with Ansible. I have also complemented my studies with courses on data engineering, AI-based assistants and cybersecurity.',
@@ -86,7 +84,7 @@
 
   const UI = {
     es: {
-      typed: ['4.º curso · Ingeniería de Sistemas de Información', 'Universidad CEU San Pablo · Madrid', 'Python · Java · C · SQL · Linux · Redes', 'Disponible para prácticas'],
+      typed: ['4.º curso · Ingeniería de Sistemas de Información', 'Universidad CEU San Pablo · Madrid', 'Python · Java · C · SQL · Linux · Redes'],
       langLabel: 'Switch to English',
       all: 'Todos',
       done: 'Completado',
@@ -105,7 +103,7 @@
       mailSubject: 'Contacto desde el portfolio'
     },
     en: {
-      typed: ['4th year · Information Systems Engineering', 'CEU San Pablo University · Madrid', 'Python · Java · C · SQL · Linux · Networking', 'Open to internships'],
+      typed: ['4th year · Information Systems Engineering', 'CEU San Pablo University · Madrid', 'Python · Java · C · SQL · Linux · Networking'],
       langLabel: 'Cambiar a español',
       all: 'All',
       done: 'Completed',

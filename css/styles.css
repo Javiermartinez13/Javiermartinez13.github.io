@@ -343,13 +343,6 @@ button, input, textarea { font: inherit; color: inherit; }
   font-weight: 600;
   font-size: 1.05rem;
 }
-.dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--ok);
-  animation: pulse 2s ease-in-out infinite;
-}
 
 /* ---------- 5. Secciones y tarjetas ---------- */
 .section { padding-block: 72px; }
