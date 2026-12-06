@@ -39,7 +39,7 @@
     'nav.education': 'Education',
     'nav.projects': 'Projects',
     'nav.contact': 'Contact',
-    'hero.lead': 'Fourth-year Information Systems Engineering student. I\'m interested in understanding how a system works end to end — from the code to the network — and building reliable, well-documented solutions.',
+    'hero.lead': 'Fourth-year Information Systems Engineering student. I like knowing how things work under the hood, whether that\'s tinkering with Linux, designing a database or building an application. Right now I\'m into data and AI, and whenever I can I end up mixing what I learn with Formula 1.',
     'hero.cta.projects': 'View projects',
     'hero.cta.cv': 'Download CV',
     'hero.stat.year.k': 'Year',
