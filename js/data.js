@@ -235,6 +235,20 @@ window.PORTFOLIO = {
   */
   PROJECTS: [
     {
+      title: 'ISO',
+      tagline: { es: 'El uno contra uno de la NBA · en desarrollo', en: 'The NBA one-on-one · in development' },
+      status: 'wip',
+      type: 'personal',
+      text: {
+        es: 'Una web para comparar a dos jugadores de la NBA cara a cara con datos reales de la temporada 2025-26: medias, percentiles, gráfico de radar, evolución partido a partido y mapas de tiro dibujados en SVG, con una crónica que resume el duelo. Los datos los descargan y validan scripts en Python y se guardan como JSON, así que la web es totalmente estática: React con TypeScript, con despliegue en GitHub Pages mediante GitHub Actions. Tiene tests de los datos y de la interfaz, modo claro y oscuro y revisión de accesibilidad.',
+        en: 'A website to compare two NBA players head to head with real data from the 2025-26 season: averages, percentiles, a radar chart, game-by-game trends and SVG shot charts, plus a write-up that sums up the matchup. Python scripts download and validate the data and store it as JSON, so the site is fully static: React with TypeScript, set up to deploy to GitHub Pages with GitHub Actions. It has tests for the data and the interface, light and dark modes and an accessibility review. (Site in Spanish.)'
+      },
+      tags: ['React', 'TypeScript', 'Vite', 'Python', 'SVG', 'Vitest', 'Pytest', 'GitHub Actions'],
+      // Pendiente de publicar. Cuando esté en GitHub Pages, pon aquí su dirección
+      // (el nombre del repositorio aún es provisional).
+      url: ''
+    },
+    {
       title: 'SABOREA',
       tagline: { es: 'Recetario online con comunidad', en: 'Online recipe book with a community' },
       status: 'done',
